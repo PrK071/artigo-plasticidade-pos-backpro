@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "bp_adam": {
+      "n_seeds": 5,
+      "early_mean": 0.7453,
+      "late_mean": 0.7301,
+      "late_ci95": 0.0092,
+      "delta_plasticity": -0.0152,
+      "delta_ci95": 0.0093,
+      "bwt_mean": -0.4927,
+      "bwt_ci95": 0.038,
+      "final_erank": 25.41,
+      "final_erank_ci95": 2.8,
+      "final_dormant": 0.3492,
+      "final_dormant_ci95": 0.0447,
+      "peak_mem_mb": 1.65,
+      "peak_mem_ci95": 0.0
+    },
+    "cbp": {
+      "n_seeds": 5,
+      "early_mean": 0.7369,
+      "late_mean": 0.7337,
+      "late_ci95": 0.0059,
+      "delta_plasticity": -0.0032,
+      "delta_ci95": 0.0105,
+      "bwt_mean": -0.4991,
+      "bwt_ci95": 0.0244,
+      "final_erank": 25.87,
+      "final_erank_ci95": 3.03,
+      "final_dormant": 0.3758,
+      "final_dormant_ci95": 0.0371,
+      "peak_mem_mb": 1.65,
+      "peak_mem_ci95": 0.0
+    },
+    "fast_weights_ttt": {
+      "n_seeds": 5,
+      "early_mean": 0.7651,
+      "late_mean": 0.7349,
+      "late_ci95": 0.0047,
+      "delta_plasticity": -0.0302,
+      "delta_ci95": 0.0036,
+      "bwt_mean": -0.5177,
+      "bwt_ci95": 0.0289,
+      "final_erank": 28.74,
+      "final_erank_ci95": 2.11,
+      "final_dormant": 0.5945,
+      "final_dormant_ci95": 0.0347,
+      "peak_mem_mb": 2.16,
+      "peak_mem_ci95": 0.0
+    },
+    "mono_forward": {
+      "n_seeds": 5,
+      "early_mean": 0.7187,
+      "late_mean": 0.7433,
+      "late_ci95": 0.0074,
+      "delta_plasticity": 0.0246,
+      "delta_ci95": 0.0102,
+      "bwt_mean": -0.4047,
+      "bwt_ci95": 0.0331,
+      "final_erank": 37.15,
+      "final_erank_ci95": 1.89,
+      "final_dormant": 0.2766,
+      "final_dormant_ci95": 0.039,
+      "peak_mem_mb": 0.65,
+      "peak_mem_ci95": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1_bp_collapse": {
+      "bp_delta_mean": -0.0152,
+      "p_ttest_vs_0": 0.010601,
+      "pearson_acc_erank": -0.1546,
+      "sustained": false
+    },
+    "H2_plasticity_rescue": {
+      "comparisons_vs_bp": {
+        "cbp": {
+          "gain_vs_bp": 0.0036,
+          "ci95": 0.0105,
+          "p_raw": 0.395801,
+          "p_holm": 0.498675
+        },
+        "fast_weights_ttt": {
+          "gain_vs_bp": 0.0048,
+          "ci95": 0.0099,
+          "p_raw": 0.249337,
+          "p_holm": 0.498675
+        },
+        "mono_forward": {
+          "gain_vs_bp": 0.0132,
+          "ci95": 0.0071,
+          "p_raw": 0.006607,
+          "p_holm": 0.019822
+        }
+      },
+      "sustained": false
+    },
+    "H3_local_memory": {
+      "memory_reduction_ratio": 0.6061,
+      "mono_late_mean": 0.7433,
+      "bp_late_mean": 0.7301,
+      "sustained": true
+    }
+  }
+}

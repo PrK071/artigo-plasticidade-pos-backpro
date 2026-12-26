@@ -1,0 +1,15 @@
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloads brutos de datasets torchvision (reconstruiveis automaticamente)
+data/
+
+# Smoke tests sinteticos e arquivos temporarios
+results/smoke_numpy/
+results/smoke_torch/
+*.tmp
+.DS_Store
+Thumbs.db

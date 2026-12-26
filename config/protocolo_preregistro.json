@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0.0",
+  "title": "Alem do Backpropagation Estatico: Perda de Plasticidade, Memoria Rapida (TTT) e Regras Locais sob Fluxos Nao-Estacionarios",
+  "target_journal": "Revista Conecta (ISSN 2675-004X) / Revista Datapoint (eISSN 3086-433X)",
+  "architecture": {
+    "permuted_fmnist": {"type": "MLP", "dims": [784, 256, 256, 10], "activation": "ReLU"},
+    "cifar10_shift": {"type": "CompactCNN+MLP", "hidden": 256, "num_classes": 10}
+  },
+  "stream_config": {
+    "num_tasks": 50,
+    "seeds": [0, 1, 2, 3, 4],
+    "epochs_per_task": 2,
+    "batch_size": 128,
+    "lr": 0.001,
+    "dormant_tau": 0.01
+  },
+  "algorithms": ["bp_adam", "cbp", "fast_weights_ttt", "mono_forward"],
+  "preregistered_hypotheses": {
+    "H1_bp_collapse": "Delta_A_(41..50 vs 1..10) <= -0.05 (p < 0.05 across 5 seeds) and Pearson r(A, erank) > 0.60",
+    "H2_plasticity_rescue": "CBP and Fast-Weights gain >= +0.05 over BP in final 10 tasks (exact Student-t 95% CI, df=4, > 0)",
+    "H3_local_memory": "Mono-Forward reduces peak activation/training memory >= 20% while keeping competitive plasticity"
+  }
+}
